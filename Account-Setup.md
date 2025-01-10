@@ -6,6 +6,6 @@
 * Download and install the docker desktop app from the Docker website (set up an account through GitHub - hopefully thats right)
 * Set up the winter BCB 420 image and container using this command
 
-`docker run -e PASSWORD=changeit  -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024
+`docker run -e PASSWORD=<mypassword>  -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024-arm64
 `
-* Go to http://localhost:8787/ (linked in docker container under "port") and log into RStudio with USERNAME: rstudio, PASSWORD: changeit
+* Go to http://localhost:8787/ and log into RStudio with USERNAME: rstudio and my chosen password
