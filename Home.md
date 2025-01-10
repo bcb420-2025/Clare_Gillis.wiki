@@ -1,4 +1,10 @@
 # Welcome to Clare's journal for BCB420!
+### Meet the author
+* Name: Clare Gillis
+* Program: Bioinformatics and Computational Biology Specialist
+* BCB430 project topic: Using AI to design antibodies
+* Email: clare.gillis@mail.utoronto.ca
+* Favourite hobby: Rock climbing!
 
 Below, you will find links to all of my journal entries for BCB420 sorted by topic.
 
