@@ -14,6 +14,7 @@ Below, you will find links to all of my journal entries for BCB420 sorted by top
 * R Basics following [https://bcb420-2025.github.io/R_basics/ this material]
 * Bioinfo Basics following [https://bcb420-2025.github.io/Bioinfo_Basics/ this material]
 
+[[Category:BCB420_2025]]
 {{CC-BY}}
 
 
