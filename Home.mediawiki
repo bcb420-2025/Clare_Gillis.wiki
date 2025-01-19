@@ -11,6 +11,7 @@ Below, you will find links to all of my journal entries for BCB420 sorted by top
 == Intro ==
 * [https://github.com/bcb420-2025/Clare_Gillis/wiki/Account-Setup Account Setup]
 * General course prep following [https://bcb420-2025.github.io/General_course_prep/ this material]
+* [https://github.com/bcb420-2025/Clare_Gillis/wiki/Plagiarism-and-academic-integrity:-Citation-Models Reference guide/examples]
 * R Basics following [https://bcb420-2025.github.io/R_basics/ this material]
 * Bioinfo Basics following [https://bcb420-2025.github.io/Bioinfo_Basics/ this material]
 
