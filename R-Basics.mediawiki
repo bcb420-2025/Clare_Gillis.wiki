@@ -1,0 +1,5 @@
+Notes on [https://bcb420-2025.github.io/R_basics/ Unit 2 - R Basics]
+
+Time expected: 4 hours
+Actual time: ...
+
