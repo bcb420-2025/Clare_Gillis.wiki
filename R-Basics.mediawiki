@@ -1,5 +1,27 @@
 Notes on [https://bcb420-2025.github.io/R_basics/ Unit 2 - R Basics]
 
 Time expected: 4 hours
-Actual time: ...
+
+Actual time: 1 hour
+
+'''Chapter 2 - Installing R and R Studio'''
+* Tasks 1 & 2 & 3- Already have R, RStudio, and docker installed
+* Image is set of instructions for building a container (system, packages, etc)
+* Container is instance of an image (like an environment)
+* Anything on the container is erased when the container stops running
+* Volume lets you attach container to file system
+* This maps directory PWD on your computer to /home/rstudio/projects on the container
+
+<!-- code to map container to file system -->
+<div class="toccolours mw-collapsible mw-collapsed" style="width:800px">
+<div class="mw-collapsible-content">
+<source lang="R">
+-v ${PWD}:/home/rstudio/projects
+</source>
+</div>
+  </div>
+* Task 4 - Done!
+* search() - show all packages loaded
+* ls("package:<package>")
+* Task 5 - Done!
 
