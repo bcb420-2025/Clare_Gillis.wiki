@@ -25,3 +25,8 @@ Actual time: 1 hour
 * ls("package:<package>")
 * Task 5 - Done!
 
+'''Chapter 3 Setup R to work with it'''
+* Task 6 - Done!
+* Task 7 - Done!
+* Task 8 - Done!
+
