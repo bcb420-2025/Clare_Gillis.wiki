@@ -20,11 +20,13 @@ Classes:
 * CTL-L3: Frontal cortex layer III pyramidal neurons (L3) of control individuals without Down Syndrome (CTL)
 * CTL-L5: Frontal cortex layer V pyramidal neurons (L5) of control individuals without Down Syndrome (CTL)
 
-Sample sizes: 12 DS (Down Syndrome) (6M/6F) and 19 CTR (Control) (9M/8F)
+Sample sizes: 12 DS (Down Syndrome) (6M/6F) and 17 CTR (Control) (9M/8F)
 
 Reference Genome: Gencode GRCh38 (includes 78724 total genes)
 
 Number of genes detected: 61906
+
+Number of replicates: 2 (quite low)
 
 
 ## Selection process:
@@ -34,16 +36,9 @@ A journal entry documenting my process of choosing a dataset for Assignment #1 -
 The field of research I'm interested in (for BCB430 project) doesn't really incorporate gene expression analysis, so I'm thinking more about experimental conditions that interest me personally.
 
 Condition I'm interested in: Alzheimer's disease.
+
 Search term for GEO Datasets: ("alzheimer disease"[MeSH Terms] OR Alzheimer's[All Fields]) AND "Homo sapiens"[porgn] NOT "single cell"[All Fields] AND "Expression profiling by high throughput sequencing"[Filter]
 
 This retrieved 293 items, so I began by looking through the titles of the datasets to find one that caught my eye. I found this entry: [Single-nucleus RNA-Seq and spatial transcriptomics characterization of Alzheimer’s Disease and Down Syndrome (https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE233208)
 
 I didn't know that there might be a connection between down syndrome and Alzheimer's disease so I am interested in looking into this through a gene expression analysis. Moeover, this dataset is recent (2024) so is likely higher quality than older datasets.
-
-## Study overview
-
-### Purpose
-
-### Methods
-
-
