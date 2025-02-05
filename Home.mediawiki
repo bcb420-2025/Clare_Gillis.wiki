@@ -16,7 +16,7 @@ Below, you will find links to all of my journal entries for BCB420 sorted by top
 * Bioinfo Basics following [https://bcb420-2025.github.io/Bioinfo_Basics/ this material]
 
 == Assignment 1 - Cleaning Data ==
-* Choosing a dataset
+* [https://github.com/bcb420-2025/Clare_Gillis/wiki/Choosing-a-Dataset Choosing a dataset]
 
 {{CC-BY}}
 
