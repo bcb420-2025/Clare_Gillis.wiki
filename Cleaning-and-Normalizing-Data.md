@@ -1,0 +1,29 @@
+## 1.1
+
+What are Hugo gene symbols? - Standardized symbols to represent genes. My files do not have these. 
+
+What do the rows and columns in my file represent?
+
+Rows: Sample ID
+
+Columns: Genes (Ensembl ID for the gene)
+
+Supplementary files provided that map Sample ID to metadata, and Ensembl accession to gene info (including HUGO symbol)
+
+Need to install an updated version of the readxl package to import the gene metadata file.
+
+I don't see any obvious signs of outliers due to measurement error, so I will not exclude any data.
+
+Some of the counts are fractional - this is odd because the file is entitles count_matrix. However, many of the values are integers. The read depth is not standard across samples so the dataset is not CPM normalized (which is mentioned later in the paper). 
+
+**According to a [BioStars post](https://www.biostars.org/p/438146/#438165) by [swbarnes2](https://www.biostars.org/u/4407/) *"RSEM will return expected counts as fractions, because it assigns ambiguously assigned reads fractionally to all the places it thinks that read might have come from"* so the count matrices are likely just the RESM count matrices (the paper mentions this is the tool they used to quantify aligned reads)**
+
+## 1.2 
+After watching the lecture videos, it is obvious that RSEM gives fraction counts. Not much of an insight anymore.
+
+After normalizing, I get this. Not to bad, the points are quite well segregated between the different layers.
+<img width="740" alt="Screenshot 2025-02-07 at 8 15 51 PM" src="https://github.com/user-attachments/assets/2a8cfec2-0c0f-4a12-8f0c-b2bca85593ee" />
+
+*How am I supposed to choose the min_num_samples?*
+
+Mine seem to have a LOT that are lowly expressed in many samples, so I don't have a smooth-ish curve until I use a crazy high min_num_samples (80+). I think I'm just going to deal with a messy curve - there just ARE many lowly expressed genes. My smallest group is 14 (Layer 5, DS) so I'll go with min_num_samples of 11 to make sure things expressed in only Layer5-DS are picked up.
