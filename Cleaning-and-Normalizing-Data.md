@@ -1,4 +1,4 @@
-## 1.1
+## 1.1 - Initial exploration
 
 What are Hugo gene symbols? - Standardized symbols to represent genes. My files do not have these. 
 
@@ -18,7 +18,7 @@ Some of the counts are fractional - this is odd because the file is entitles cou
 
 **According to a [BioStars post](https://www.biostars.org/p/438146/#438165) by [swbarnes2](https://www.biostars.org/u/4407/) *"RSEM will return expected counts as fractions, because it assigns ambiguously assigned reads fractionally to all the places it thinks that read might have come from"* so the count matrices are likely just the RESM count matrices (the paper mentions this is the tool they used to quantify aligned reads)**
 
-## 1.2 
+## 1.2 - Normalization
 After watching the lecture videos, it is obvious that RSEM gives fraction counts. Not much of an insight anymore.
 
 After normalizing, I get this. Not to bad, the points are quite well segregated between the different layers.
@@ -27,3 +27,13 @@ After normalizing, I get this. Not to bad, the points are quite well segregated 
 *How am I supposed to choose the min_num_samples?*
 
 Mine seem to have a LOT that are lowly expressed in many samples, so I don't have a smooth-ish curve until I use a crazy high min_num_samples (80+). I think I'm just going to deal with a messy curve - there just ARE many lowly expressed genes. My smallest group is 14 (Layer 5, DS) so I'll go with min_num_samples of 11 to make sure things expressed in only Layer5-DS are picked up.
+
+1.3 - Post normalization & writing report
+
+Why do some sample names have an R? most are like h270, h271... but some have h293 & h293R. Does this mean replicate? If so, why do only some have that?
+
+Actually no. It looks like not all of the samples have technical replicates (based on the supplementary files). 
+
+FOUND IT! I read the files in to opposite names accentally (read L3 as L5 and vice versa) This still doesnt really explain the R sucffices but the filenames now match the supplementary files so at least thats good...
+
+Ok I think their naming conventions are just reallyyyyy weird. Probably multiple people working on this that never standardized their naming convention. From what I can infer, it looks like initially, all samples were run once but split into two technical replicates (A and B). If that didn't work (one or both of them failed to meet the quality threshold,) they ran them again, again split into 2 technical replicates and added an R to the name. This part is NOT standardized - some people put the R right after the sample ID (h270R-A), some put it after a dash with the replicate ID (h270-AR). After this, things get even LESS standardized. For Layer 5, they combined exactly 2 technical replicates per sample into 1 sample, then left all extras (leftover technical replicates from replicated sampling) as individuals. For Layer 3, they left replicates separate if they aren't from the same round of RNAseq (i.e. one has an R, one does not). All this is to say, I think if two samples have the same sample ID and layer, they are technical replicates and should be combined. 
