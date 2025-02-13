@@ -18,6 +18,7 @@ Below, you will find links to all of my journal entries for BCB420 sorted by top
 == Assignment 1 - Cleaning Data ==
 * [https://github.com/bcb420-2025/Clare_Gillis/wiki/Choosing-a-Dataset Choosing a dataset]
 * [https://github.com/bcb420-2025/Clare_Gillis/wiki/Cleaning-and-Normalizing-Data Cleaning and Normalizing Data]
+* [https://github.com/bcb420-2025/Clare_Gillis/blob/main/A1_ClareGillis/ClareGillis_html.html FINAL HTML FILE]
 
 {{CC-BY}}
 
