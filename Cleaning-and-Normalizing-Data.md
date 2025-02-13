@@ -50,3 +50,13 @@ I'll pick the most recent first I guess - is that more accurate?
 
 Still a lot of duplicate IDs and symbols. I'll try keeping the *best* one for each set of duplicates. Longest transcript? Protein coding gene? There doesn't seem to be a filter for transcript lenght. There is one for biotype, but it doesn't give me anything back. I guess I'll have to just take the first one (not a great solution). I don't think averaging them would be a good idea since I'm not 100% sure they're the same gene...
 
+# 4.2 Compiling and Uploading
+
+Uh oh. It won't compile. It compiled yesterday. Said ensembl timed out - I think ensembl is down. Yep the website says it sent me to a mirror. So how can I check if it will compile once ensembl is back up?? 
+
+It might be back up - compiled on my docker rstudio, trying now on command line docker - it worked eventually.
+
+Checking over MDS plot before submitting - why is it only showing one point for Layer5 CTR??? They're not identical... FOUND IT!! used my sample_type_df instead of sample_type_dt!!
+
+Ok finally - submitting.
+
