@@ -21,7 +21,7 @@ Below, you will find links to all of my journal entries for BCB420 sorted by top
 * [https://github.com/bcb420-2025/Clare_Gillis/blob/main/A1_ClareGillis/ClareGillis_html.html FINAL HTML FILE]
 
 == Homework - Annotation Resource ==
-* Human Phenotype Ontology
+* [https://github.com/bcb420-2025/Clare_Gillis/wiki/Annotation-Resource:-Human-Phenotype-Ontology Human Phenotype Ontology]
 
 {{CC-BY}}
 
