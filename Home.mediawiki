@@ -20,6 +20,11 @@ Below, you will find links to all of my journal entries for BCB420 sorted by top
 * [https://github.com/bcb420-2025/Clare_Gillis/wiki/Cleaning-and-Normalizing-Data Cleaning and Normalizing Data]
 * [https://github.com/bcb420-2025/Clare_Gillis/blob/main/A1_ClareGillis/ClareGillis_html.html FINAL HTML FILE]
 
+== Assignment 2 - Differential Gene expression and Preliminary ORA ==
+* [https://github.com/bcb420-2025/Clare_Gillis/wiki/Home/_edit Differential Gene Expression]
+* [https://github.com/bcb420-2025/Clare_Gillis/wiki/Home/_edit Thresholded over-representation analysis]
+* [https://github.com/bcb420-2025/Clare_Gillis/wiki/Home/_edit Interpretation and write-up]
+
 == Homework - Annotation Resource ==
 * [https://github.com/bcb420-2025/Clare_Gillis/wiki/Annotation-Resource:-Human-Phenotype-Ontology Human Phenotype Ontology]
 
