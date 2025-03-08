@@ -4,7 +4,7 @@
 - [x] Multiple hypothesis testing - correct your p-values using a multiple hypothesis correction method. Which method did you use? And Why? How many genes passed correction?
 - [x] Show the amount of differentially expressed genes using an MA Plot or a Volcano plot. Highlight genes of interest.
 - [x] Visualize your top hits using a heatmap. Do you conditions cluster together? Explain why or why not.
-* Make sure all your figures have proper heading and labels. Every figure included in the report should have a detailed figure legend
+- [ ] Make sure all your figures have proper heading and labels. Every figure included in the report should have a detailed figure legend
 
 Note: Quasi Likelihood model is highly recommended for bulk RNAseq data (like ours)
 
