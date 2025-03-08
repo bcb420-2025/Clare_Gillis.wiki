@@ -1,4 +1,3 @@
-## 1.1 - Starting assignment
 ### TODO:
 - [x] Calculate p-values for each of the genes in your expression set. How many genes were significantly differentially expressed? What thresholds did you use and why?
 - [x] Multiple hypothesis testing - correct your p-values using a multiple hypothesis correction method. Which method did you use? And Why? How many genes passed correction?
@@ -6,6 +5,7 @@
 - [x] Visualize your top hits using a heatmap. Do you conditions cluster together? Explain why or why not.
 - [ ] Make sure all your figures have proper heading and labels. Every figure included in the report should have a detailed figure legend
 
+## 1.1 - Starting assignment
 Note: Quasi Likelihood model is highly recommended for bulk RNAseq data (like ours)
 
 doing this step d <- estimateDisp(d, model_design_pat) I keep getting Design matrix not of full rank - what does this mean? - ok it looks like that means the variables I'm using for the model are redundant - patient and diagnosis are directly correlated. So, I'll do diagnosis and layer (should group by layer but correct for layer differences)
@@ -19,3 +19,9 @@ Volcano plot is a plot of log p val against log fold change that shows significa
 Should I make the volcano plot with raw or BH corrected P-values? I made both and they look identical except for a difference in scale.
 
 ### 1.2 Moving on to heat mapping
+
+Use ComplexHeatmapping
+
+That wasn't too bad.
+Looks like my genes cluster quite well by diagnosis, and a bit by layer. I'll need to readjust the legend and scale though.
+Also I chose to do 5th and 95th percentile for colours (instead of max and min) because there seemed to be quite a lot of outliers. 
