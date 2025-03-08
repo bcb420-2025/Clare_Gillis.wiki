@@ -18,7 +18,7 @@ Volcano plot is a plot of log p val against log fold change that shows significa
 
 Should I make the volcano plot with raw or BH corrected P-values? I made both and they look identical except for a difference in scale.
 
-### 1.2 Moving on to heat mapping
+## 1.2 Moving on to heat mapping
 
 Use ComplexHeatmapping
 
