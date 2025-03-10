@@ -25,8 +25,9 @@ Below, you will find links to all of my journal entries for BCB420 sorted by top
 * [https://github.com/bcb420-2025/Clare_Gillis/wiki/Thresholded-over%E2%80%90representation-analysis Thresholded over-representation analysis]
 * [https://github.com/bcb420-2025/Clare_Gillis/wiki/Interpretation-and-write%E2%80%90up Interpretation and write-up]
 
-== Homework - Annotation Resource ==
-* [https://github.com/bcb420-2025/Clare_Gillis/wiki/Annotation-Resource:-Human-Phenotype-Ontology Human Phenotype Ontology]
+== Homework ==
+* [https://github.com/bcb420-2025/Clare_Gillis/wiki/Annotation-Resource:-Human-Phenotype-Ontology Annotation Resource — Human Phenotype Ontology]
+* [https://github.com/bcb420-2025/Clare_Gillis/wiki/g:Profiler g:Profiler]
 
 {{CC-BY}}
 
