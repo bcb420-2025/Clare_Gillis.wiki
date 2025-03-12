@@ -12,4 +12,5 @@ Also autoimmune disease causes inflammation - theres the last term solved.
 
 # 2 Write up
 
-
+How do i add captions to my figures?? I got it to work for ggplot, but can't find it for Heatmap...
+I gave up. Just put it in italics under the heatmap, best i can do.
