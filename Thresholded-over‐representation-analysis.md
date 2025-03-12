@@ -1,6 +1,6 @@
 TODO:
 - [x] Extract set of significantly up-regulated and down-regulated genes
-- [ ] With your significantly up-regulated and down-regulated set of genes run a thresholded gene set enrichment analysis
+- [x] With your significantly up-regulated and down-regulated set of genes run a thresholded gene set enrichment analysis
 
 Which method did you choose and why?
 
