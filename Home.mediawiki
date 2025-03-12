@@ -24,6 +24,7 @@ Below, you will find links to all of my journal entries for BCB420 sorted by top
 * [https://github.com/bcb420-2025/Clare_Gillis/wiki/Differential-Gene-Expression Differential Gene Expression]
 * [https://github.com/bcb420-2025/Clare_Gillis/wiki/Thresholded-over%E2%80%90representation-analysis Thresholded over-representation analysis]
 * [https://github.com/bcb420-2025/Clare_Gillis/wiki/Interpretation-and-write%E2%80%90up Interpretation and write-up]
+* [https://github.com/bcb420-2025/Clare_Gillis/blob/main/Clare_Gillis_A2/A2_Clare_Gillis.html FINAL HTML FILE]
 
 == Homework ==
 * [https://github.com/bcb420-2025/Clare_Gillis/wiki/Annotation-Resource:-Human-Phenotype-Ontology Annotation Resource — Human Phenotype Ontology]
