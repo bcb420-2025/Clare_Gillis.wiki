@@ -26,6 +26,11 @@ Below, you will find links to all of my journal entries for BCB420 sorted by top
 * [https://github.com/bcb420-2025/Clare_Gillis/wiki/Interpretation-and-write%E2%80%90up Interpretation and write-up]
 * [https://github.com/bcb420-2025/Clare_Gillis/blob/main/Clare_Gillis_A2/A2_Clare_Gillis.html FINAL HTML FILE]
 
+== Assignment 3 - Data set Pathway and Network Analysis ==
+* [https://github.com/bcb420-2025/Clare_Gillis/wiki/Non%E2%80%90thresholded-Gene-set-Enrichment-Analysis Non-thresholded Gene set Enrichment Analysis]
+* [link Visualize your Gene set Enrichment Analysis in Cytoscape]
+* [link Links to an external site.Interpretation and detailed view of results & Finalize and submit]
+
 == Homework ==
 * [https://github.com/bcb420-2025/Clare_Gillis/wiki/Annotation-Resource:-Human-Phenotype-Ontology Annotation Resource — Human Phenotype Ontology]
 * [https://github.com/bcb420-2025/Clare_Gillis/wiki/g:Profiler g:Profiler]
