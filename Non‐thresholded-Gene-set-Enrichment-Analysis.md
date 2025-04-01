@@ -15,7 +15,11 @@ Caused by: java.lang.module.InvalidModuleDescriptorException: Unsupported major.
 
 There's an issue with my java version... - trying to switch to an older GSEA version (4.3.3 instead of 4.4.0 because it seems to say it will work with java 11, which i have) 
 
-## 1.2 Answer questions
+## 1.2 Interpreting the data
+
+I'm trying to read the pos and neg tsv data but it keeps telling me that there are issues with lines not having 12 columns - but when i manually inspect and try to fix the lines, there are no issues. i'm just going to have to remove the messed up lines because there are ve4ry few.
+
+# 2 Answer questions
 
 ### What method did you use? What genesets did you use? Make sure to specify versions and cite your methods.
 I did it in R using the ranking of ALL genes in my set. 
@@ -32,6 +36,8 @@ Ok but last time i got 14 SIGNFICANT results and   total results
 this time results dont have a p value??? they just exist. 
 
 #### After 1.1, fixed java issue
-Now I have 
+Now I have 6372 total results and 1781 significant results with a threshold of 0.05. This is way less total results than the 17703 from all_gprofiler, and wayyy more than the 14 significant results from all_gprofiler.
 
 ### How do these results compare to the results from the thresholded analysis in Assignment #2. Compare qualitatively. Is this a straight forward comparison? Why or why not?
+
+This is not a super straightforward comparison because i have so many results from GSEA - i'll need to get overarching pathways to see true patterns. Because I only had 14 significant results from g_profiler, it was easy to infer patterns. But i have way more significant results and way less total results than from gprofiler. But no matter what, at a glance, I'm seeing some key words like "amntibody" "antigen" "T-cell" "Interferon" in the top results from my GSEA implying that this one also came up with lots of immune dysregulation. The next part of the assignment will help me see better. 
