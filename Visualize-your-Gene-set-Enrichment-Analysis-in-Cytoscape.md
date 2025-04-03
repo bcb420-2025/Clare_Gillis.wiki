@@ -11,7 +11,7 @@ I think i've figured it out. I'm annotating with AutoAnnotation, making clusters
 
 Ok i think I have what i need now. TPO signaling is definitely biggest, and although that wasnt highlighted in A2 (and i dont think highlighted in the paper) there is definitely a link between DS and up-regulated TPO signaling!
 
-# Answering questions
+# 2 Answering questions
 ## 1. Create an enrichment map - how many nodes and how many edges in the resulting map? What thresholds were used to create this map? Make sure to record all thresholds. Include a screenshot of your network prior to manual layout.
 Annotate your network - what parameters did you use to annotate the network. If you are using the default parameters make sure to list them 
 as well.
