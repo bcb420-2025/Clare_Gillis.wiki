@@ -34,3 +34,9 @@ Using your networks and results from the previous section add one of the followi
 
 * It looks like my genes are either in a pathway returned from the enrichment analysis, or have no annotation. The 2 heatmaps must contain the exact same genes (both 4255 genes, and one is a subset of the other) EVEN WHEN LOOKING AT ONLY SIGNIFICANT PATHWAYS
 * I guess this is kind of expected. I'm looking at DS which affects a ton of genes, and is quite well studied. So I guess all the genes are pretty much either part of a well studied, significant pathway, or we don't really know what they do.
+* uh oh... i dont think any of my significantly differentially expressed genes are unannotated.
+* I guess i'll just taky my most significant of the unannotated?
+* NVM I was doing it wrong - there are 323.
+* They cluster perfectly by diagnosis and DS is generally upregulated
+* Maybe they're just random chr21 genes? I'll check.
+* Nope, not even most of them are chr21, theres a big distribution.
