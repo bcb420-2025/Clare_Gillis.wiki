@@ -23,9 +23,11 @@ Using your networks and results from the previous section add one of the followi
 
 * Could do with TPO...
 
-- [ ] Sometimes the most interesting information is the gene that has no information. In this type of pathway analysis we can only discover what we have already described previously in the literature or pathway databases. Often pathways found in one disease are applicable to other diseases so this technique can be very helpful. It is important to highlight any genes that are significantly differentially expressed in your model but are not annotated to any pathways. We refer to this set of genes as the dark matter.
+- [x] Sometimes the most interesting information is the gene that has no information. In this type of pathway analysis we can only discover what we have already described previously in the literature or pathway databases. Often pathways found in one disease are applicable to other diseases so this technique can be very helpful. It is important to highlight any genes that are significantly differentially expressed in your model but are not annotated to any pathways. We refer to this set of genes as the dark matter.
 
 * Include a heatmap of any significant genes that are not annotated to any of the pathways returned in the enrichment analysis.
 * Include a heatmap of any significant genes that are not annotated to any pathways in entire set of pathways used for the analysis.
 
 * Could be interesting, but also time consuming...
+
+* I'll do this one, its mostly coding.
