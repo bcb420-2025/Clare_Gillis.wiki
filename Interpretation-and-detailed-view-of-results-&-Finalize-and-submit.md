@@ -40,3 +40,4 @@ Using your networks and results from the previous section add one of the followi
 * They cluster perfectly by diagnosis and DS is generally upregulated
 * Maybe they're just random chr21 genes? I'll check.
 * Nope, not even most of them are chr21, theres a big distribution.
+* I messed this up - ended up normalizing by chromosome size and chr21 is wayyyy overrepresented :)
